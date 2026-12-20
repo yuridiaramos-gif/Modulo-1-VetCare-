@@ -1,0 +1,8 @@
+<ActionBar [title]="servicio?.nombre || 'Modulo 1 VetCare'"></ActionBar>
+
+<StackLayout padding="16" *ngIf="servicio">
+  <Label [text]="servicio.nombre" fontSize="22" fontWeight="bold" marginBottom="6"></Label>
+  <Label [text]="'Especie: ' + servicio.especie" fontSize="15" marginBottom="6"></Label>
+  <Label [text]="'Precio: $' + servicio.precio" fontSize="16" fontWeight="bold" marginBottom="10"></Label>
+  <Label [text]="servicio.descripcion" fontSize="15" textWrap="true"></Label>
+</StackLayout>
