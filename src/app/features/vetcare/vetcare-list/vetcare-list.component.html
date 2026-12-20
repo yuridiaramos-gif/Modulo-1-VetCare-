@@ -1,0 +1,15 @@
+<ActionBar title="Modulo 1 VetCare"></ActionBar>
+
+<StackLayout padding="12">
+  <Label *ngIf="avisoPlataforma" [text]="avisoPlataforma" fontWeight="bold" marginBottom="10"></Label>
+
+  <ListView [items]="servicios">
+    <ng-template let-servicio="item">
+      <StackLayout padding="10" borderBottomWidth="1" borderColor="#E0E0E0">
+        <Label [text]="servicio.nombre" fontSize="18" fontWeight="bold"></Label>
+        <Label [text]="servicio.especie + ' - $' + servicio.precio" fontSize="14"></Label>
+        <Label [text]="servicio.descripcion" fontSize="13" textWrap="true"></Label>
+      </StackLayout>
+    </ng-template>
+  </ListView>
+</StackLayout>
