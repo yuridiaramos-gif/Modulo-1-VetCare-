@@ -1,6 +1,7 @@
 <ActionBar title="Modulo 1 VetCare"></ActionBar>
 
 <StackLayout padding="12">
+  <Image src="res://mi_logo" width="120" height="120" stretch="aspectFit" horizontalAlignment="center" marginBottom="10"></Image>
   <Label *ngIf="avisoPlataforma" [text]="avisoPlataforma" fontWeight="bold" marginBottom="10"></Label>
 
   <ListView [items]="servicios">
